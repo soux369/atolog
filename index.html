@@ -1,259 +1,194 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>あとログ - 「あとで読む」を、もう溜め込まない。</title>
-    <meta name="description" content="あとログ（Atolog）は、積読や「後で見る」動画の消化を強力にサポートするプライバシー重視のブックマーク管理アプリです。おすすめ3選機能やセキュアブラウザ、オフライン対応のサムネイルキャッシュを搭載。">
-    <meta name="keywords" content="あとログ, Atolog, あとで読む, 積読, ブックマーク, セキュアブラウザ, サムネイルキャッシュ">
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="icon.png">
-
-    <!-- Open Graph Protocol (OGP) -->
-    <meta property="og:title" content="あとログ - 「あとで読む」を、もう溜め込まない。">
-    <meta property="og:description" content="積読や「後で見る」動画の消化を強力にサポート。おすすめ3選機能、セキュアブラウザ、サムネイルキャッシュを搭載。">
-    <meta property="og:image" content="icon.png">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="あとログ">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あとログ - 「あとで読む」を、もう溜め込まない。</title>
+  <meta name="description" content="あとログ（Atolog）は、積読や「後で見る」動画の消化を強力にサポートするプライバシー重視のブックマーク管理アプリです。おすすめ3選機能やセキュアブラウザ、オフライン対応のサムネイルキャッシュを搭載。">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="app.css?v=2">
+  <noscript><style>.rv{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
-
 <body>
-    <div class="page-wrapper">
-
-    <!-- Ambient Grid & Fluid Background Glow -->
-    <div class="dot-pattern"></div>
-    <div class="aurora-glow glow-orange"></div>
-    <div class="aurora-glow glow-blue"></div>
-
-    <!-- Header Navbar -->
-    <nav class="header-nav">
-        <div class="container navbar-container">
-            <a href="#" class="nav-brand">
-                <img src="icon.png" alt="あとログ" class="brand-icon">
-                <span class="brand-name">あとログ</span>
-            </a>
-            <a href="https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E3%83%AD%E3%82%B0-%E3%81%82%E3%81%A8%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E8%A1%A8%E7%A4%BA/id6759195555" class="btn-download-nav" target="_blank" rel="noopener noreferrer">App Storeで開く</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero-sec">
-        <div class="container hero-wrap">
-            <div class="hero-info">
-                <span class="hero-badge"><i class="fa-solid fa-cloud-arrow-down"></i> App Store 正式配信中</span>
-                <h1>「あとで読む」を、<br><span>確実に消化する。</span></h1>
-                <p>
-                    あとログ（Atolog）は、溜まりがちなブックマークや「後で見る」動画を確実に消化するためのブックマーク管理アプリです。快適な入力フローとプライバシー保護ブラウザで、あなたのインプット環境を最適化します。
-                </p>
-                <div class="app-action-group">
-                    <a href="https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E3%83%AD%E3%82%B0-%E3%81%82%E3%81%A8%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E8%A1%A8%E7%A4%BA/id6759195555" class="hero-cta" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-apple"></i>
-                        <div class="cta-text">
-                            <span class="cta-subtitle">Download on the</span>
-                            <span class="cta-title">App Store</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="hero-media">
-                <div class="phone-mockup-perspective">
-                    <div class="iphone-mockup">
-                        <div class="iphone-bezel">
-                            <div class="iphone-island"></div>
-                            <img src="images/screen-home.jpg" alt="あとログ ホーム画面" class="iphone-screen">
-                            <div class="glass-reflection"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Experience Steps Section -->
-    <section class="experience-sec">
-        <div class="container">
-            <div class="section-title-wrap">
-                <h2>ためる、選ぶ、読む。</h2>
-                <p>情報のインプットから消化まで、ストレスのないスムーズな体験をデザインしました。</p>
-            </div>
-
-            <!-- Step 1: Stock -->
-            <div class="step-block">
-                <div class="step-desc">
-                    <div class="step-num"><span></span>Step 01</div>
-                    <h3>ためる：二度手間のない<br>シームレス登録</h3>
-                    <p>
-                        他アプリやSafariの共有メニューから共有するだけで、またはコピーしたURLを持って「あとログ」を起動するだけで、登録モーダルが自動的に最前面に立ち上がります。余計なタップを排除した瞬速のブックマーク体験を提供します。
-                    </p>
-                    <ul class="step-feature-list">
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> 共有メニュー（Share Sheet）対応</li>
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> 起動時のクリップボードURL自動認識</li>
-                    </ul>
-                </div>
-                <div class="step-media">
-                    <div class="iphone-mockup">
-                        <div class="iphone-bezel">
-                            <div class="iphone-island"></div>
-                            <img src="images/screen-home.jpg" alt="URL自動認識登録" class="iphone-screen">
-                            <div class="glass-reflection"></div>
-                        </div>
-                    </div>
-                    <div class="detail-status-card">
-                        <div class="status-header">
-                            <span>登録ステータス</span>
-                            <span class="status-circle"></span>
-                        </div>
-                        <div class="status-row">
-                            <span class="status-label">URL自動取得</span>
-                            <span class="status-value green">完了</span>
-                        </div>
-                        <div class="status-row">
-                            <span class="status-label">入力項目</span>
-                            <span class="status-value">自動抽出</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Step 2: Select -->
-            <div class="step-block reverse">
-                <div class="step-desc">
-                    <div class="step-num"><span></span>Step 02</div>
-                    <h3>選ぶ：選択ストレスを<br>完全ゼロにする「3選」</h3>
-                    <p>
-                        「溜め込みすぎて何から手をつければいいか分からない」という問題を解決します。あとログは、あなたのリストから今消化すべき「3つのアイテム」だけを厳選して提示。余計な情報を見せず、集中してインプットに向き合える環境を作ります。
-                    </p>
-                    <ul class="step-feature-list">
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> 意思決定の負担を最小化</li>
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> 消化するリズムの定着</li>
-                    </ul>
-                </div>
-                <div class="step-media">
-                    <div class="iphone-mockup">
-                        <div class="iphone-bezel">
-                            <div class="iphone-island"></div>
-                            <img src="images/screen-home.jpg" alt="おすすめ3選画面" class="iphone-screen">
-                            <div class="glass-reflection"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Step 3: Read -->
-            <div class="step-block">
-                <div class="step-desc">
-                    <div class="step-num"><span></span>Step 03</div>
-                    <h3>読む：覗き見を防ぐ<br>プライバシーブラウザ</h3>
-                    <p>
-                        アプリ内に独自の超安全ブラウザを完備。クッキーや外部トラッカーの追跡をすべてカットし、画面キャプチャの防止機能、さらにバックグラウンドへ移行した際にリスト画面を目隠しする「プライバシーシールド」で、あなたの読書を守ります。
-                    </p>
-                    <ul class="step-feature-list">
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> スクリーンショット撮影の完全ブロック</li>
-                        <li class="step-feature-item"><i class="fa-solid fa-circle-check"></i> バックグラウンド時の目隠しシールド</li>
-                    </ul>
-                </div>
-                <div class="step-media">
-                    <div class="iphone-mockup">
-                        <div class="iphone-bezel">
-                            <div class="iphone-island"></div>
-                            <img src="images/screen-detail.jpg" alt="内蔵セキュアブラウザ画面" class="iphone-screen">
-                            <div class="glass-reflection"></div>
-                        </div>
-                    </div>
-                    <div class="detail-status-card" style="border-color: rgba(10, 132, 255, 0.2);">
-                        <div class="status-header">
-                            <span>セキュリティ強度</span>
-                            <span class="status-circle" style="background: var(--accent-blue);"></span>
-                        </div>
-                        <div class="status-row">
-                            <span class="status-label">スクショ防止</span>
-                            <span class="status-value" style="color: var(--accent-blue);">アクティブ</span>
-                        </div>
-                        <div class="status-row">
-                            <span class="status-label">画面シールド</span>
-                            <span class="status-value" style="color: var(--accent-blue);">有効</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Detailed Features Grid Section -->
-    <section class="features-grid-sec">
-        <div class="container">
-            <div class="section-title-wrap">
-                <h2>細部までこだわり抜いた独自機能</h2>
-                <p>ただのリンク集ではない、快適な体験と信頼性のためのアプローチ。</p>
-            </div>
-            
-            <div class="custom-grid">
-                <!-- Card 1 -->
-                <div class="custom-card">
-                    <div class="card-icon"><i class="fa-solid fa-image"></i></div>
-                    <h3>サムネイルをローカル保存</h3>
-                    <p>ブックマーク追加時にサムネイル画像を自動的に抽出・端末内に直接保存（キャッシュ）します。元サイトの画像が削除されたり、通信状況が悪い場所でも、リストの美しい見た目を損ないません。</p>
-                </div>
-                
-                <!-- Card 2 -->
-                <div class="custom-card">
-                    <div class="card-icon"><i class="fa-solid fa-gauge-high"></i></div>
-                    <h3>0ms起動の快適性</h3>
-                    <p>ローカルデータベース駆動で設計されているため、アプリの起動時やリストスクロール時にネットワーク通信を待つ必要がありません。瞬時に開き、一瞬で操作可能です。</p>
-                </div>
-                
-                <!-- Card 3 -->
-                <div class="custom-card">
-                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                    <h3>外部送信ゼロの安全性</h3>
-                    <p>あなたが保存したURL、履歴、メモ、タグなどのデータは、一切外部サーバーに送信されません。すべての情報はスマートフォン内部で完結し、完全な匿名性とプライバシーが約束されます。</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Download Call To Action Section -->
-    <section id="download" class="cta-sec">
-        <div class="container cta-inner">
-            <h2>積読の山を、インプットに変えよう。</h2>
-            <p>あとログをダウンロードして、スマートな情報の消化を今すぐ体験しましょう。</p>
-            <div class="app-action-group" style="justify-content: center; display: flex;">
-                <a href="https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E3%83%AD%E3%82%B0-%E3%81%82%E3%81%A8%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E8%A1%A8%E7%A4%BA/id6759195555" class="hero-cta" target="_blank" rel="noopener noreferrer">
-                    <i class="fa-brands fa-apple"></i>
-                    <div class="cta-text">
-                        <span class="cta-subtitle">Download on the</span>
-                        <span class="cta-title">App Store</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-wrap">
-            <div class="footer-info">
-                <p>&copy; 2026 あとログ. All Rights Reserved.</p>
-            </div>
-            <div class="footer-links" style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center;">
-                <a href="privacy.html" class="footer-privacy-link">プライバシーポリシー / Privacy Policy</a>
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform" class="footer-privacy-link" target="_blank" rel="noopener noreferrer">サポート / Support</a>
-            </div>
-        </div>
-    </footer>
+  <header class="site-head">
+    <div class="site-head-inner">
+      <a class="site-brand" href="index.html">
+        <img src="assets/icon.png" alt="あとログ" class="site-brand-icon">
+        <span>あとログ</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#features">特徴</a>
+        <a href="#screens">画面</a>
+        <a href="#download">入手</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+      </nav>
     </div>
-</body>
+  </header>
 
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <figure class="hero-visual">
+          <img src="assets/home.jpg" alt="あとログのあとで消化リスト画面">
+        </figure>
+
+        <div class="hero-body">
+          <h1 id="hero-title" class="hero-title">
+            <span class="line-break">「あとで読む」を、</span>
+            <span class="line-break">もう溜め込まない。</span>
+          </h1>
+
+          <div class="hero-stats" aria-label="消化ログの実績">
+            <div class="hero-stat">
+              <span class="hero-stat-label">累計消化</span>
+              <span class="hero-stat-value js-stat-total">4</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-label">消化時間</span>
+              <span class="hero-stat-value"><span class="js-stat-min">16</span><span class="hero-stat-unit">分</span></span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-label">今週の消化</span>
+              <span class="hero-stat-value js-stat-week">4</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn-store" href="https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E3%83%AD%E3%82%B0-%E3%81%82%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E8%A1%A8%E7%A4%BA/id6759195555" target="_blank" rel="noopener noreferrer">
+              <svg class="store-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.53 2.72-1.3z"/>
+              </svg>
+              <span class="btn-label">
+                <span class="small">Download on the</span>
+                <span class="big">App Store</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement" aria-label="アプリの概要">
+      <div class="statement-inner">
+        <p class="statement-lead rv">あとログは、溜まりがちな「あとで読む」や「後で見る」を、確実に消化するためのブックマーク管理アプリです。</p>
+      </div>
+    </section>
+
+    <section id="features" class="ledger" aria-label="主な特徴">
+      <div class="ledger-inner">
+        <article class="ledger-row">
+          <h2 class="ledger-word rv">ためる</h2>
+          <p class="ledger-body rv" style="--d:.06s">共有メニューから送るだけ。コピーした URL は、起動した瞬間に自動で認識して登録画面が開きます。二度手間のない、シームレスな登録。</p>
+          <div class="ledger-visual ledger-visual--ui">
+            <div class="ui-card ui-list">
+              <div class="ui-row"><span class="ui-label">登録ステータス</span><span class="ui-tag">READY</span></div>
+              <div class="ui-row"><span class="ui-label">URL自動取得</span><span class="ui-value">完了</span></div>
+              <div class="ui-row"><span class="ui-label">入力項目</span><span class="ui-value">自動抽出</span></div>
+              <div class="ui-row"><span class="ui-label">共有メニュー</span><span class="ui-value">対応</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <h2 class="ledger-word rv">選ぶ</h2>
+          <p class="ledger-body rv" style="--d:.06s">溜めすぎて、どれから読むか選べない。その問題を解決するのが「おすすめ3選」。今消化すべき 3 つだけを提示するので、選ぶストレスはゼロです。</p>
+          <div class="ledger-visual ledger-visual--pick">
+            <img src="assets/home.jpg" alt="おすすめ3選を消化ボタン" loading="lazy">
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <h2 class="ledger-word rv">読む</h2>
+          <p class="ledger-body rv" style="--d:.06s">内蔵のセキュアブラウザで読みます。トラッカーは遮断、スクリーンショットは防止、背面に回ればリストを目隠しするプライバシーシールドで、読書を守ります。</p>
+          <div class="ledger-visual ledger-visual--browser">
+            <img src="assets/detail.jpg" alt="セキュアブラウザ機能トグルと設定画面" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="philosophy" aria-labelledby="philosophy-heading">
+      <div class="philosophy-inner">
+        <h2 id="philosophy-heading" class="philosophy-title rv">こだわり</h2>
+        <div class="settings-list">
+          <div class="settings-row rv">
+            <span class="settings-key">サムネイル保存先</span>
+            <div class="settings-val">
+              <span class="settings-main">端末内ローカル</span>
+              <span class="settings-note">元画像が消えても・オフラインでも見た目が崩れない</span>
+            </div>
+          </div>
+          <div class="settings-row rv" style="--d:.06s">
+            <span class="settings-key">外部サーバー送信</span>
+            <div class="settings-val">
+              <span class="settings-main">ゼロ</span>
+              <span class="settings-note">URL・履歴・メモは端末の中だけで完結</span>
+            </div>
+          </div>
+          <div class="settings-row rv" style="--d:.12s">
+            <span class="settings-key">起動とスクロール</span>
+            <div class="settings-val">
+              <span class="settings-main">通信待ちなし</span>
+              <span class="settings-note">ローカル DB 駆動</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="duet" aria-labelledby="screens-heading">
+      <div class="duet-inner">
+        <h2 id="screens-heading" class="duet-title rv">画面</h2>
+        <div class="duet-stage">
+          <figure class="duet-fig duet-fig--main">
+            <img src="assets/detail.jpg" alt="あとログの設定とプライバシー保護画面" loading="lazy">
+            <figcaption class="duet-cap">設定・プライバシー保護</figcaption>
+          </figure>
+          <figure class="duet-fig duet-fig--side">
+            <img src="assets/home.jpg" alt="あとログのあとで消化リスト画面" loading="lazy">
+            <figcaption class="duet-cap">あとで消化リスト</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="download" class="night-band">
+    <div class="night-dl rv">
+      <div class="night-dl-id">
+        <img src="assets/icon.png" alt="あとログ" class="night-dl-icon">
+        <div>
+          <p class="night-dl-name">あとログ</p>
+          <p class="night-dl-note">iOS に対応（無料）</p>
+        </div>
+      </div>
+      <a class="btn-store btn-store--light" href="https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E3%83%AD%E3%82%B0-%E3%81%82%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E8%A1%A8%E7%A4%BA/id6759195555" target="_blank" rel="noopener noreferrer">
+        <svg class="store-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.53 2.72-1.3z"/>
+        </svg>
+        <span class="btn-label">
+          <span class="small">Download on the</span>
+          <span class="big">App Store</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="night-foot">
+      <div class="night-foot-inner">
+        <a class="night-brand" href="https://yuechan.moe" target="_blank" rel="noopener noreferrer">
+          <img src="favicon.svg" alt="">
+          <span class="house-name">yuechan.moe</span>
+        </a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform" target="_blank" rel="noopener noreferrer">サポート</a>
+        <a href="https://apps.yuechan.moe" target="_blank" rel="noopener noreferrer">apps.yuechan.moe</a>
+        <a href="index.html">トップ</a>
+        <span class="night-spacer"></span>
+        <span class="night-copy">© 2026 あとログ</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
 </html>
